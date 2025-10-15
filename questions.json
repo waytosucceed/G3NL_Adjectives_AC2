@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Identify the adjective of quantity in the sentence:<br> \"There were many toys in the playroom.\"",
+    "options": ["were", "many", "toys"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Adjectives of quality describe the characteristics or qualities of a noun.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Fill in the blank with an adjective of quantity:<br> There are ______ clouds in the sky today.",
+    "options": ["white", "few", "beautiful"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Identify the adjective in the sentence:<br> \"The graceful ballerina danced across the stage.\"",
+    "options": ["the", "ballerina", "graceful"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Fill in the blank with an adjective of quality:<br> The ______ sunset painted the sky with beautiful colours.",
+    "options": ["ample", "several", "breathtaking"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Fill in the blank with an adjective of quality:<br> The ______ kitten purred softly as it slept.",
+    "options": ["tiny", "furry", "sleepy", "all of the above"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Identify the adjective of quantity in the sentence:<br> \"I have plenty of time to finish my homework.\"",
+    "options": ["finish", "plenty", "time"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which of the following is an adjective of quality?",
+    "options": ["Barve", "Many", "Several"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which sentence contains an adjective of quality?",
+    "options": ["There are a few apples left.", "The intelligent student won the prize.", "He has enough money."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Choose the adjective of quantity from the options below:",
+    "options": ["Honest", "Tall", "Several"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Which word is an adjective in this sentence?<br> The fluffy cat sat on the couch.",
+    "options": ["cat", "fluffy", "sat"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "What does the word \"tall\" describe in this sentence?<br> The tall giraffe ate leaves from the tree.",
+    "options": ["giraffe", "leaves", "tree"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Which sentence has an adjective?",
+    "options": ["I ran to the park.", "She has a balloon.", "The red balloon floated away."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "What is the adjective in this sentence? <br>We saw a scary movie last night.",
+    "options": ["saw", "scary", "night"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Which word in this sentence is an adjective of quality?<br> The clever fox ran through the forest.",
+    "options": ["fox", "clever", "ran"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "In the sentence below, which word shows an adjective of quality?<br> They climbed the steep hill.",
+    "options": ["steep", "climbed", "they"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Choose the adjective of quality:",
+    "options": ["few", "cold", "some"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Which adjective describes the shape or size?<br> The giant balloon flew into the sky.",
+    "options": ["flew", "giant", "sky"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "What kind of adjective is the word \"bright\" in this sentence? <br>The bright sun shone over the sea.",
+    "options": ["adjective of quality", "adjective of quantity", "noun"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "What is the quality adjective in this sentence?<br> The friendly dog wagged its tail.",
+    "options": ["dog", "wagged", "friendly"],
+    "correct": 2
+  }
+]
